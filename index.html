@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  :root {
+    --primary: #0f172a;
+    --accent: #38bdf8;
+    --accent2: #8b5cf6;
+    --dark: #020617;
+    --light: #f8fafc;
+  }
+
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+  }
+
+  /* Hero */
+  .hero-custom {
+    background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+    color: white;
+    padding: 100px 0;
+  }
+
+  /* Navbar */
+  .navbar-custom {
+    background-color: var(--dark) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+
+  .navbar-custom .nav-link {
+    color: #cbd5e1 !important;
+    transition: color 0.3s;
+  }
+  .navbar-custom .nav-link:hover {
+    color: var(--accent) !important;
+  }
+
+  /* Section titles */
+  h2 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+
+  /* Skills & Tools cards */
+  .tool-card, .skill-item {
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.15);
+  }
+
+  /* Project cards */
+  .card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-8px);
+  }
+
+  .btn-custom {
+    background: var(--accent);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 24px;
+    font-weight: 600;
+  }
+  .btn-custom:hover {
+    background: #0ea5e9;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--dark);
+  }
+  .navbar-custom .nav-link {
+  color: #cbd5e1 !important;
+  transition: all 0.3s ease;
+  padding: 8px 12px !important;
+  border-radius: 6px;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #38bdf8 !important;
+  background-color: rgba(56, 189, 248, 0.1);
+}
+/* Hero animations */
+.hero-profile {
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero-text {
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+</style>
+
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">WFR</a>
+    <div class="navbar-nav">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#tools">AI Tools</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-custom text-center" style="background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('hero-bg.jpg') center/cover no-repeat; padding: 120px 0;">
+  <div class="container">
+    <img src="profile.png" alt="Warren Reyes" class="rounded-circle mb-4 hero-profile" width="150" height="150" style="object-fit: cover; border: 4px solid #38bdf8;">
+
+<h1 class="display-4 fw-bold hero-text">Hi, I'm Warren Reyes</h1>
+<p class="lead hero-text">AI BRANDING MANAGER | VIDEO EDITOR | SOCIAL MEDIA MANAGER</p>
+  </div>
+</section>
+
+<!-- About -->
+<!-- About -->
+<section id="about" class="py-5" style="background: #f1f5f9;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">About Me</h2>
+      <div class="mx-auto" style="width: 60px; height: 4px; background: #38bdf8; border-radius: 2px;"></div>
+    </div>
+
+    <div id="aboutCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+      <div class="carousel-indicators" style="position: relative; margin-bottom: 30px;">
+        <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#aboutCarousel" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1 - Video Editor & Branding -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center align-items-center">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+              <img src="about1.jpg" class="img-fluid rounded shadow" alt="Video Editing & Branding">
+            </div>
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm p-4 p-md-5">
+                <p class="lead text-dark mb-0" style="line-height: 1.8;">
+                  I'm a <strong>Video Editor</strong> and <strong>Branding & Social Media Manager</strong> who specializes in creating high-impact visual content that captures attention and drives real engagement.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 - AI Tools -->
+        <div class="carousel-item">
+          <div class="row justify-content-center align-items-center">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+              <img src="about2.jpg" class="img-fluid rounded shadow" alt="AI Tools Mastery">
+            </div>
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm p-4 p-md-5">
+                <h5 class="fw-bold mb-3">Mastery of AI Tools</h5>
+                <p class="text-muted mb-0" style="line-height: 1.8;">
+                  Proficient in AI-powered tools including <strong>Higgsfield, Veo 3, Kling, Seedance, ElevenLabs</strong>, and advanced voice enhancement. Experienced in setting up and managing profiles on platforms such as <strong>Fanvue and OnlyFans</strong>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 - IT Background -->
+        <div class="carousel-item">
+          <div class="row justify-content-center align-items-center">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+              <img src="about3.jpg" class="img-fluid rounded shadow" alt="IT Background">
+            </div>
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm p-4 p-md-5">
+                <h5 class="fw-bold mb-3">IT Background</h5>
+                <p class="text-muted mb-0" style="line-height: 1.8;">
+                  Graduate of <strong>Bachelor of Science in Information Technology</strong>. This technical foundation gives me an edge in both creative and technical aspects of content creation and branding.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Projects</h2>
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 shadow-sm">
+          <img src="project1.jpg" class="card-img-top" alt="UGC Content Creation" style="height: 180px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Project 1</h5>
+            <p class="card-text">UGC Content Creation</p>
+            <a href="https://drive.google.com/file/d/1bREX3tPWFiwEPGjxavsChxeaSBwuoOC2/view?usp=drive_link" class="btn btn-custom mt-auto" target="_blank">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 shadow-sm">
+          <img src="project2.jpg" class="card-img-top" alt="AI Content Seedance" style="height: 180px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Project 2</h5>
+            <p class="card-text">AI Content Seedance</p>
+            <a href="https://drive.google.com/file/d/1qKYVASmR7yaGA_YBOd6YHYfc38-uj2JG/view?usp=drive_link" class="btn btn-custom mt-auto" target="_blank">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 shadow-sm">
+          <img src="project3.jpg" class="card-img-top" alt="News type Content" style="height: 180px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Project 3</h5>
+            <p class="card-text">News type Content</p>
+            <a href="https://drive.google.com/file/d/1LjKUbHAfFOflu259UGOdBWoOxXSvO2sv/view?usp=drive_link" class="btn btn-custom mt-auto" target="_blank">View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 shadow-sm">
+          <img src="project4.jpg" class="card-img-top" alt="AI Ads content" style="height: 180px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Project 4</h5>
+            <p class="card-text">AI Ads content</p>
+            <a href="https://drive.google.com/file/d/1U2DxWje3FailjxGE9zJ2AjpYZZZlGun4/view?usp=drive_link" class="btn btn-custom mt-auto" target="_blank">View</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="bg-dark text-white py-5">
+  <div class="container text-center">
+    <h2>Contact Me</h2>
+    <p>Email: warrenreyesml@gmail.com | WhatsApp No: +639357351971</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-secondary text-white text-center py-3">
+  <p>&copy; 2026 Warren Reyes. All rights reserved.</p>
+</footer>
+
+  <!-- Bootstrap JS (ilagay bago mag-close ng body) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
