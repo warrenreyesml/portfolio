@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warren Reyes - Resume</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #38bdf8;
+      --dark: #020617;
+      --light: #f1f5f9;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #f8fafc;
+    }
+    .hero-resume {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+      color: white;
+      padding: 80px 0 60px;
+    }
+    .hero-profile {
+      animation: float 3s ease-in-out infinite;
+      border: 4px solid var(--accent);
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .section-title {
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .accent-line {
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 2px;
+      margin: 10px auto 30px;
+    }
+    .info-card, .experience-card, .cert-card {
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    .experience-card:hover {
+      transform: translateY(-5px);
+    }
+    .cert-card {
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .cert-card img {
+      transition: transform 0.3s ease;
+    }
+    .cert-card:hover img {
+      transform: scale(1.05);
+    }
+    .btn-back {
+      background: var(--accent);
+      border: none;
+      border-radius: 50px;
+      padding: 12px 30px;
+      font-weight: 600;
+    }
+    .btn-back:hover {
+      background: #0ea5e9;
+    }
+    .personal-item {
+      padding: 8px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    footer {
+      background: var(--dark);
+      color: #cbd5e1;
+    }
+    .cert-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.cert-card::after {
+  content: "Click to expand";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(15, 23, 42, 0.85);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.cert-card:hover::after {
+  opacity: 1;
+}
+
+.cert-card:hover img {
+  filter: brightness(0.7);
+  transform: scale(1.03);
+}
+.info-card, .experience-card {
+  background: #1e293b !important;
+  color: #e2e8f0;
+  border: none;
+}
+
+.info-card strong, .experience-card h5 {
+  color: #ffffff;
+}
+
+.info-card .text-muted, .experience-card .text-muted {
+  color: #94a3b8 !important;
+}
+
+.personal-item {
+  border-bottom: 1px solid #334155;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero-resume text-center">
+    <div class="container">
+      <img src="profile2.png" alt="Warren Reyes" class="rounded-circle mb-4 hero-profile" width="160" height="160" style="object-fit: cover;">
+      <h1 class="display-4 fw-bold">Warren Reyes</h1>
+      <p class="lead">AI Branding Manager | Video Editor | Social Media Manager</p>
+      <a href="index.html" class="btn btn-back mt-3">← Back to Portfolio</a>
+    </div>
+  </section>
+
+  <!-- Personal Information -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center section-title">Personal Information</h2>
+      <div class="accent-line"></div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card info-card p-4 p-md-5">
+            <div class="row">
+              <div class="col-md-6 personal-item"><strong>Age:</strong> 27 years old</div>
+              <div class="col-md-6 personal-item"><strong>Birthday:</strong> April 28, 1999</div>
+              <div class="col-md-6 personal-item"><strong>Gender:</strong> Male</div>
+              <div class="col-md-6 personal-item"><strong>Civil Status:</strong> Single</div>
+              <div class="col-md-6 personal-item"><strong>Nationality:</strong> Filipino</div>
+              <div class="col-md-6 personal-item"><strong>Religion:</strong> Roman Catholic</div>
+              <div class="col-md-6 personal-item"><strong>Height:</strong> 5'7"</div>
+              <div class="col-md-6 personal-item"><strong>Weight:</strong> 65 kg</div>
+              <div class="col-md-6 personal-item"><strong>Phone:</strong> 09357351971</div>
+              <div class="col-md-6 personal-item"><strong>Email:</strong> warrenreyesml@gmail.com</div>
+              <div class="col-12 personal-item"><strong>Address:</strong> 184 Brangca, Baliuag, Bulacan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="py-5" style="background: #f1f5f9;">
+    <div class="container">
+      <h2 class="text-center section-title">Experience</h2>
+      <div class="accent-line"></div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card experience-card p-4 h-100">
+            <h5 class="fw-bold">AI Branding Manager & AI Content Creator</h5>
+            <p class="text-muted mb-2">Present</p>
+            <p>Creating high-impact AI-generated content, branding strategies, UGC videos, and ad creatives that drive engagement and growth for clients.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card experience-card p-4 h-100">
+            <h5 class="fw-bold">Freelance Video Editor</h5>
+            <p class="text-muted mb-2">Present</p>
+            <p>Editing shortform and longform content including Snapchat, YouTube, and AI-generated videos. Managed content scheduling and engagement for social media accounts.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card experience-card p-4 h-100">
+            <h5 class="fw-bold">Snapchat Account Manager</h5>
+            <p class="text-muted mb-2">Freelance</p>
+            <p>Managed and grew a Snapchat account from zero followers. Handled content editing, scheduling, and consistent posting to maintain engagement.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card experience-card p-4 h-100">
+            <h5 class="fw-bold">UGC & Ads Video Editor</h5>
+            <p class="text-muted mb-2">Present</p>
+            <p>Producing UGC-style content and AI ads for brands. Focused on creating engaging, high-converting video content for social media platforms.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center section-title">Certificates</h2>
+      <div class="accent-line"></div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card cert-card" data-bs-toggle="modal" data-bs-target="#certModal1">
+            <img src="cert-ai-blueprint.png" class="card-img-top" alt="AI Blueprint 2026" style="height: 250px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="fw-bold">AI Blueprint 2026</h6>
+              <small class="text-muted">MST Connect</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card cert-card" data-bs-toggle="modal" data-bs-target="#certModal2">
+            <img src="cert-social-media.png" class="card-img-top" alt="Social Media Management" style="height: 250px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Social Media Management Certificate 2026</h6>
+              <small class="text-muted">MST Connect</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card cert-card" data-bs-toggle="modal" data-bs-target="#certModal3">
+            <img src="cert-video-editing.png" class="card-img-top" alt="Video Editing" style="height: 250px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Video Editing Certificate</h6>
+              <small class="text-muted">Skill ni Juan</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card cert-card" data-bs-toggle="modal" data-bs-target="#certModal4">
+            <img src="cert-graphic-design.png" class="card-img-top" alt="Graphic Design" style="height: 250px; object-fit: cover;">
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Graphic Design Certificate</h6>
+              <small class="text-muted">Skill ni Juan</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <div class="modal fade" id="certModal1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-0">
+          <img src="cert-ai-blueprint.png" class="img-fluid w-100" alt="AI Blueprint 2026">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="certModal2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-0">
+          <img src="cert-social-media.png" class="img-fluid w-100" alt="Social Media Management">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="certModal3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-0">
+          <img src="cert-video-editing.png" class="img-fluid w-100" alt="Video Editing">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="certModal4" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-0">
+          <img src="cert-graphic-design.png" class="img-fluid w-100" alt="Graphic Design">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <a href="index.html" class="btn btn-back mb-3">← Back to Portfolio</a>
+      <p class="mb-0">© 2026 Warren Reyes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
